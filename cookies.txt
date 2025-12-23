@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.canva.site	TRUE	/	FALSE	1999999999	__cf_bm	9p1h0LVfiqvv94DsIQQ7YJA58paWzjKn5SoetfE5Z3w-1766480230-1.0.1.1-BNaFf2LrgQUpr.W0uvB4z5oJ6fFYFBZpSz8x9sfMkhM3UU5SoogEZU1cmdJwxPV0KxppogrJNr660iqW3yjwjkATNf8og3YFAqsOhWdM2YU
+handmadeharmonyarts.my.canva.site	TRUE	/	FALSE	1999999999	SameSite	None
+
